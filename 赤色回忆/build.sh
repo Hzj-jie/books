@@ -9,7 +9,6 @@ LC_ALL=C ls -1 *.txt | LC_ALL=C sort -V | while IFS= read -r i; do
         赤色回忆*.txt) continue ;;
     esac
     echo >> 赤色回忆.partial
-    echo "$i" >> 赤色回忆.partial
     cat "$i" >> 赤色回忆.partial
 done
 
