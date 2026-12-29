@@ -3,7 +3,7 @@
 chmod 777 赤色回忆.txt 2>/dev/null || true
 rm -f 赤色回忆.txt 赤色回忆.partial
 
-for i in *.txt; do
+LC_ALL=C ls -1 *.txt | LC_ALL=C sort -V | while IFS= read -r i; do
     [ -f "$i" ] || continue
     case "$i" in
         赤色回忆*.txt) continue ;;
