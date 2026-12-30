@@ -37,3 +37,6 @@ chmod 444 "$FULL_OUT" "$PRINT_OUT"
 
 printf '%s: %s\n' "$FULL_OUT" "$(tr -d '\r\n' < "$FULL_OUT" | sed 's/\s//g' | wc -m)"
 printf '%s: %s\n' "$PRINT_OUT" "$(tr -d '\r\n' < "$PRINT_OUT" | sed 's/\s//g' | wc -m)"
+
+git add 赤色回忆.txt 赤色回忆.印刷版.txt
+git commit -m 'Update 赤色回忆.txt 赤色回忆.印刷版.txt'
