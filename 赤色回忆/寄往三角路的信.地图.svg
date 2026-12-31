@@ -457,8 +457,8 @@
 <text x="49.16" y="84.20" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="middle" fill="#111111">① 三角路市</text>
 <text x="49.16" y="87.00" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round">1975.4 起点</text>
 <text x="49.16" y="87.00" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="middle" fill="#555555">1975.4 起点</text>
-<text x="46.38" y="74.22" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="1.10" stroke-linejoin="round">② 泽塘村</text>
-<text x="46.38" y="74.22" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="middle" fill="#111111">② 泽塘村</text>
+<text x="49.20" y="72.40" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="1.10" stroke-linejoin="round">② 泽塘村</text>
+<text x="49.20" y="72.40" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="middle" fill="#111111">② 泽塘村</text>
 <text x="31.50" y="70.50" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="1.10" stroke-linejoin="round">③ 布拉莱</text>
 <text x="31.50" y="70.50" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="middle" fill="#111111">③ 布拉莱</text>
 <text x="31.50" y="73.25" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round">1975.10–1979.1</text>
@@ -467,8 +467,8 @@
 <text x="35.60" y="80.50" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="middle" fill="#555555">娘家东去</text>
 <text x="35.60" y="83.20" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="0.90" stroke-linejoin="round">1979.1 冲散</text>
 <text x="35.60" y="83.20" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="middle" fill="#666666">1979.1 冲散</text>
-<text x="21.35" y="62.15" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round">绕山林西逃</text>
-<text x="21.35" y="62.15" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="start" fill="#333333">绕山林西逃</text>
+<text x="21.35" y="62.15" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round">绕山林西北逃</text>
+<text x="21.35" y="62.15" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="start" fill="#333333">绕山林西北逃</text>
 <text x="21.35" y="64.85" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round">1979.1–6</text>
 <text x="21.35" y="64.85" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.15" font-weight="400" text-anchor="start" fill="#555555">1979.1–6</text>
 <text x="13.95" y="53.22" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.50" font-weight="600" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="1.05" stroke-linejoin="round">④ 越界入泰</text>
@@ -499,7 +499,7 @@
 <text x="12.10" y="113.87" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.25" font-weight="400" text-anchor="start" fill="#222222">1975.4–10  强制疏散与翻山迁徙</text>
 <line x1="48.70" y1="113.07" x2="57.20" y2="113.07" stroke="#1A1A1A" stroke-width="0.78" stroke-dasharray="2.2,1.2"/>
 <path d="M57.90,113.07 L56.10,113.64 L56.50,113.07 L56.10,112.49 Z" fill="#1A1A1A"/>
-<text x="59.30" y="113.87" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.25" font-weight="400" text-anchor="start" fill="#222222">1979.1–6  婆家绕山林西逃</text>
+<text x="59.30" y="113.87" font-family="'Source Han Serif', 'Source Han Serif CN', 'Noto Serif CJK SC', serif" font-size="2.25" font-weight="400" text-anchor="start" fill="#222222">1979.1–6  婆家绕山林西北逃</text>
 <line x1="1.50" y1="117.37" x2="10.00" y2="117.37" stroke="#333333" stroke-width="1.05"/>
 <line x1="1.50" y1="117.37" x2="10.00" y2="117.37" stroke="#FFFFFF" stroke-width="0.42"/>
 <path d="M10.70,117.37 L8.90,117.99 L9.30,117.37 L8.90,116.74 Z" fill="#333333"/>
