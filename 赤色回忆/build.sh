@@ -1,10 +1,5 @@
 #!/bin/bash
 
-NO_PUSH=0
-if [ "$1" = "--no-push" ]; then
-    NO_PUSH=1
-fi
-
 FULL_OUT="赤色回忆.txt"
 PRINT_OUT="赤色回忆.印刷版.txt"
 BOOK_OUT="寄往三角路的信.txt"
@@ -50,6 +45,4 @@ git add "$FULL_OUT" "$PRINT_OUT" "$BOOK_OUT"
 if ! git diff --cached --quiet; then
     git commit -m "Update $FULL_OUT $PRINT_OUT $BOOK_OUT"
 fi
-if [ "$NO_PUSH" -eq 0 ]; then
-    git push
-fi
+git push
