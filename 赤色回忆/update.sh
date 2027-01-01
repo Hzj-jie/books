@@ -2,3 +2,4 @@
 
 wget https://raw.githubusercontent.com/Hzj-jie/books/refs/heads/master/%E8%B5%A4%E8%89%B2%E5%9B%9E%E5%BF%86/%E8%B5%A4%E8%89%B2%E5%9B%9E%E5%BF%86.txt -O 赤色回忆.txt
 wget https://raw.githubusercontent.com/Hzj-jie/books/refs/heads/master/%E8%B5%A4%E8%89%B2%E5%9B%9E%E5%BF%86/%E5%AF%84%E5%BE%80%E4%B8%89%E8%A7%92%E8%B7%AF%E7%9A%84%E4%BF%A1.pdf -O 寄往三角路的信.pdf
+wget https://raw.githubusercontent.com/Hzj-jie/books/refs/heads/master/%E8%B5%A4%E8%89%B2%E5%9B%9E%E5%BF%86/A%20Letter%20to%20Thnal%20Totueng.pdf -O "A Letter to Thnal Totueng.pdf"
